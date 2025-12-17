@@ -1,0 +1,2 @@
+# Fish
+My fish config
